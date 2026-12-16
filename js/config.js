@@ -66,7 +66,7 @@ const CONFIG = {
   /* ---------- STUDENT ---------- */
   student: [
     { text: "is awarded to", top: 368, size: 18, color: "#222222", weight: "500", style: "italic", align: "center" },
-    { text: "ABUL KALAM AZAD",  top: 391, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
+    { text: "MD BABLUR RASHID",  top: 391, size: 24, color: "#222222", weight: "700", style: "normal", align: "center" }
   ],
 
   /* ---------- COMPETENCY LIST ---------- */
