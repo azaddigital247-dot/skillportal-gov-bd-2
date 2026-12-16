@@ -2,13 +2,13 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "/certificate-view-candidate-x7k92m4q8-ksdfklokj3784-sdflkshf990dsf",
+      "destination": "/certificate-view?regCandidateId=LRNMu31qqR3xlg1-9MmxNdhkklct7J1wZarUj03ELEm6WGulMgt950kTAk1f0cMyjigr",
       "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/certificate-view-candidate-x7k92m4q8-ksdfklokj3784-sdflkshf990dsf",
+      "source": "/certificate-view?regCandidateId=LRNMu31qqR3xlg1-9MmxNdhkklct7J1wZarUj03ELEm6WGulMgt950kTAk1f0cMyjigr",
       "destination": "/index.html"
     }
   ]
