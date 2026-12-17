@@ -26,3 +26,31 @@ body { margin: 0; background: #ffffff; font-family: Calibri, "Segoe UI", Arial, 
     grid-template-columns: 106px 6px 1fr;
     align-items: baseline;
 }
+/* AUTOMATIC MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        overflow-x: hidden;
+        background: #ffffff;
+    }
+
+    .page {
+        zoom: calc(100vw / 794px);
+        width: 794px !important;
+        margin: 0 auto !important;
+        box-sizing: border-box;
+        transform: none;
+    }
+
+    .toolbar {
+        padding: 8px;
+    }
+
+    .toolbar button {
+        font-size: 14px;
+    }
+}
